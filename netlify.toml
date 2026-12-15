@@ -1,0 +1,6 @@
+# Static, single-page HTML site: no framework, package manager or dependencies.
+# The build copies the page into a clean publish folder as index.html so it is
+# served at the site root (the source file has no index.html name).
+[build]
+  command = "mkdir -p dist && cp 'akash_kreationz_compact_cards_creator_categories (1).html' dist/index.html"
+  publish = "dist"
